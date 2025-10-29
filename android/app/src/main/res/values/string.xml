@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Avsar</string>
+
+    <!-- Facebook SDK -->
+    <string name="facebook_app_id">1418361729460581</string>
+    <string name="fb_login_protocol_scheme">fb1418361729460581</string>
+    <string name="facebook_client_token">3264d7785c92d2c4737b375ee6fc7b5b</string>
+
+</resources>

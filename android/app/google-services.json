@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "993836849106",
+    "project_id": "avsar-f536e",
+    "storage_bucket": "avsar-f536e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:993836849106:android:7de98c29e1f27babca1a0b",
+        "android_client_info": {
+          "package_name": "com.example.avsar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "993836849106-pt50hg1380j30h9mevmmc6o06m5dair9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBU1_lp_NO5WMBSjW1WHeJWTJrgz0ArEtg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "993836849106-pt50hg1380j30h9mevmmc6o06m5dair9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "993836849106-mqqn2sjqk1rn24720ovu996tmbqq0eap.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.avsar"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
